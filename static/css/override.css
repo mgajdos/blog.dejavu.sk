@@ -43,3 +43,19 @@ code {
         white-space: pre;
     }
 }
+
+.hold-gameplay {
+    margin: 24px auto;
+    text-align: center;
+}
+
+.hold-gameplay img {
+    border: 1px solid #777;
+    border-radius: 37px;
+}
+
+.hold-gameplay figcaption {
+    margin-top: 10px;
+    color: #626262;
+    font: 15px/1.45 Georgia, serif;
+}
